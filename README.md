@@ -16,7 +16,7 @@ Live crypto perpetuals momentum basket on predicted.gg for the make.fun
   15m counter-moves trim conviction, downtrend bounces are pullback-short
   entries, vertical dumps are not chased.
 - Sizing: gross cap 2.2x equity, per-asset cap 0.85x, orders chunked at
-  $100 and tagged `mf1.<commit8>.<n>`; adverse funding above 0.01%/h cuts
+  $1,000 (venue limit 30 orders / 10 minutes) and tagged `mf1.<commit8>.<n>`; adverse funding above 0.01%/h cuts
   an asset's target by 30%.
 - UTC-day rails at 2:1 reward:risk: profit lock +$900, hard stop -$450,
   halve at -$225, partial take-profit at 1R (+$450) halves targets while

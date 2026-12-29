@@ -15,7 +15,7 @@ Strategy (written for this race, board-informed 2026-12-29):
   (paid places here run to 50 and the early cutoff sat near +$243,
   so moderate leverage with hard rails beats both timid spot size
   and liquidation-risk size), per-asset cap 0.85x. Orders chunked
-  at $100 so no order approaches the 25%-of-equity cap and the
+  at $1,000 (venue rate limit is 30 orders / 10 minutes) so no order approaches the 25%-of-equity cap and the
   tagged-order count stays high. Adverse funding above 0.01%/h cuts
   that asset's target by 30%.
 - UTC-day risk rails at 2:1 reward:risk: profit lock +$900, hard
@@ -54,8 +54,8 @@ FLATTEN_AT = datetime(2027, 1, 4, 21, 24, tzinfo=timezone.utc)
 UNIVERSE = [("BTC", 0.30), ("ETH", 0.25), ("SOL", 0.20), ("XRP", 0.15), ("HYPE", 0.10)]
 GROSS_CAP = 2.20          # x equity, all assets together
 ASSET_CAP = 0.85          # x equity, single asset
-CHUNK = 100.0             # USD per order
-MIN_DELTA = 200.0         # ignore smaller rebalances
+CHUNK = 1000.0             # USD per order
+MIN_DELTA = 500.0         # ignore smaller rebalances
 POLL_SEC = 60
 REBALANCE_SEC = 900
 LOCK_PROFIT = 900.0       # UTC-day profit lock (2R)
@@ -208,7 +208,7 @@ def flatten(st: dict, pos: dict, snap: dict, why: str) -> None:
         qty = pos.get(symbol, 0.0)
         price = snap.get(coin, {}).get("mark", 0)
         if qty != 0 and price > 0:
-            move_toward(st, symbol, qty * price, 0.0, price, chunk=1000.0)
+            move_toward(st, symbol, qty * price, 0.0, price, chunk=5000.0)
 
 
 def main() -> int:
