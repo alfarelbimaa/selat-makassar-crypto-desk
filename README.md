@@ -1,11 +1,12 @@
 # Selat Makassar Crypto Desk
 
-![Python](https://img.shields.io/badge/python-3.13-blue)
-![predicted.gg](https://img.shields.io/badge/predicted.gg-live%20paper-0ea5a4)
-![make.fun](https://img.shields.io/badge/make.fun-predicted--crypto--week--02-7c3aed)
+[![make.fun · predicted-crypto-week-02](https://make.fun/badge/predicted-crypto-week-02.svg)](https://make.fun/bounty/predicted-crypto-week-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02)
+[![rank](https://make.fun/badge/predicted-crypto-week-02/alfarelbimaa/selat-makassar-crypto-desk/rank.svg)](https://make.fun/bounty/predicted-crypto-week-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02)
+[![reward](https://make.fun/badge/predicted-crypto-week-02/alfarelbimaa/selat-makassar-crypto-desk/reward.svg)](https://make.fun/bounty/predicted-crypto-week-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02)
 
 Live crypto perpetuals momentum basket on predicted.gg for the make.fun
-`predicted-crypto-week-02` race (28 Dec 2026 – 4 Jan 2027 UTC).
+[predicted-crypto-week-02](https://make.fun/bounty/predicted-crypto-week-02)
+race (28 Dec 2026 – 4 Jan 2027 UTC).
 
 ## Strategy
 
